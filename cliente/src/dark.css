@@ -1,0 +1,23 @@
+body {
+  background-color: #454d55; 
+  color: #ffffff; /* Texto blanco */
+}
+
+/* Estilo para los inputs (cajas de texto) en modo oscuro */
+.form-control {
+  background-color: #2c3034 !important; /* Gris oscuro */
+  border: 1px solid #6c757d;
+  color: white !important;
+}
+
+/* Cuando escribes en el input */
+.form-control:focus {
+  background-color: #212529 !important;
+  color: white !important;
+  box-shadow: 0 0 0 0.25rem rgba(66, 70, 73, 0.5);
+}
+
+/* Para que los botones se vean bien */
+.btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
